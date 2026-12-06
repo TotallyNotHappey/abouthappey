@@ -19,14 +19,17 @@
       "tag": "The Confident One.",
       "image": "documents/Angery.png",
       "order": 2,
-      "bio": "WIP",
-      "species": "",
-      "pronouns": "",
-      "gender": "",
-      "sexuality": "",
+      "bio": "Angery is a arctic fox that wears a red plaid shirt with black jeans and a baseball cap. He's short tempered and does",
+      "species": "Arctic Fox",
+      "pronouns": "He/Him",
+      "gender": "Cisgender",
+      "sexuality": "Heterosexual",
       "aliases": "",
       "flag": "",
-      "relations": []
+      "relations": [
+        "Happey",
+        "Happina"
+      ]
     },
     {
       "name": "Happina",
@@ -103,7 +106,7 @@
       "tag": "The Solitude One.",
       "image": "documents/Uncia.png",
       "order": 8,
-      "bio": "Uncia is a non-binary Snow Leopard with grey fur and black black spots on their fur.",
+      "bio": "Uncia is a non-binary Snow Leopard with grey fur and black black spots on their fur. They live in the urban areas of Luminara where they live with their partner",
       "species": "Snow Leopard",
       "pronouns": "They/Them",
       "gender": "Non-Binary",
@@ -120,7 +123,7 @@
       "tag": "The Rebellious One.",
       "image": "documents/Rina.png",
       "order": 9,
-      "bio": "Full documentation pending — bug happey for the lore.",
+      "bio": "Rina is female jackalope, a jackrabbit and a antelope with peach-beige fur. Living in the country-side of Luminara, she lives in a house with her pet rabbit called \"Quishe\". She also really likes quesadillas.",
       "species": "",
       "pronouns": "",
       "gender": "",
@@ -135,7 +138,20 @@
       "name": "About",
       "tag": "Happey",
       "order": 1,
-      "bio": "Hello! I'm Happey! Don't get me confused with Happey! He is one of my first OC's that I've created.\n\nI'm really just a person on the internet that's into many, many things Roblox related.\n\nIf you want to learn more about me, click or find a app on the Desktop called About, it will give you many info about this website, why I made it and much more!",
+      "bio": "Hello! I'm Happey! Don't get me confused with Happey! He is one of my first OC's that I've created.\n\nI'm really just a person on the internet that's into many, many things Roblox related.\n\nI've worked on this website for a really long time, the first time I made the first versions of this website was when I saw someone's about me page on a website called neocites, I loved how it looked so I worked on my own version of it. After a year, I had the idea of reworking the whole website as the old version was old and very messy, if you enjoyed my about me website, thank you and be sure to look out for new updates (that'll come out once in a blue moon lol)",
+      "species": "",
+      "pronouns": "",
+      "gender": "",
+      "sexuality": "",
+      "aliases": "",
+      "flag": "",
+      "relations": []
+    },
+    {
+      "name": "Credits",
+      "tag": "And some other stuff",
+      "order": 2,
+      "bio": "This website's UI was inspired by the well-know discontinnued Operating System known as Windows 10. Most icons are mostly from KDE Plasma's Breeze Theme (more or so cuz im too lazy to draw and make my own) and more of the miscellaneous stuff in the website itself is based off of many, many, different Linux Distributions. And lastly, the messaging system is based off of strawpage.",
       "species": "",
       "pronouns": "",
       "gender": "",
@@ -151,7 +167,7 @@
       "tag": "About the Omegaverse",
       "image": "documents/omegaverse.png",
       "order": 1,
-      "bio": "The Omegaverse is a universe that consists of all Characters shown in this Documentation. It consists of a Solar System similar to that of our universes that contains a Planet called HP-289 inhabited by anthro characters known as furries, humanoids, and other creatures alike. It includes almost everything our home planet Earth has to offer, like water, plants, oxygen, ect.",
+      "bio": "The Omegaverse is a universe that consists of all Characters shown in this Documentation. It consists of a Solar System similar to that of our universes that contains a Planet called OM-289 inhabited by anthro characters known as furries, humanoids, and other creatures alike. It includes almost everything our home planet Earth has to offer, like water, plants, oxygen, ect. Most of the characters inside OM-289 live in a country called Luminara.",
       "species": "",
       "pronouns": "",
       "gender": "",
@@ -159,6 +175,23 @@
       "aliases": "",
       "flag": "",
       "relations": []
+    }
+  ],
+  "changelog": [
+    {
+      "name": "2.1 LTS",
+      "tag": "6/12/26",
+      "bio": "Fixed skip button not working.\nAdded button that does nothing and a button that does something in settings\nUpdated documentation a bit (im never finishing it either way)\nand i think thats about it"
+    },
+    {
+      "name": "2.0 LTS",
+      "tag": "08/10/26",
+      "bio": "Reworked the whole site.\nAdded alot of apps. Go check them out or smth.\nAdded documentation for my original characters.\nand much more..."
+    },
+    {
+      "name": "???",
+      "tag": "04/12/25",
+      "bio": "LOST."
     }
   ]
 }
