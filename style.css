@@ -30,7 +30,7 @@
     background:transparent; align-items:center; justify-content:center; flex-direction:column; gap:18px;
     opacity:0; pointer-events:none;
   }
-  #loading.show { display:flex; }
+  #loading.show { display:flex; pointer-events:auto; }
   #loading.in { opacity:1; transition:opacity .5s cubic-bezier(0, 0, 0.58, 1.0); }
   #loading.out { opacity:0; transition:opacity 2.5s cubic-bezier(0, 0, 0.58, 1.0); }
   #loading img { width:128px; height:128px; object-fit:contain; }
